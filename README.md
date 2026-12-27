@@ -2,8 +2,6 @@
 
 Wewnętrzna aplikacja webowa, która codziennie zbiera publicznie dostępne ceny i dostępność produktów ze sklepów internetowych, łączy oferty tego samego produktu i zamienia je w pulpity, alerty oraz raporty. Rozwijałem ją podczas praktyk.
 
-> **To repozytorium zawiera tylko opis.** Kod, dane i konfiguracja należą do firmy, w której odbywałem praktyki, dlatego ich tu nie ma. Z tego samego powodu pomijam nazwę firmy, marek i monitorowanych sklepów.
-
 **Stack:** Python · FastAPI · PostgreSQL · Jinja2 · JavaScript (bez frameworka) · Playwright · httpx · BeautifulSoup · pytest · systemd
 
 ## Problem
